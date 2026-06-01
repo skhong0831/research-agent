@@ -1,0 +1,32 @@
+{
+  "youtube": {
+    "channels": [
+      {
+        "id": "UCbmNph6atAoGfqLoCL_duAg",
+        "name": "Yannic Kilcher"
+      },
+      {
+        "id": "UCZHmQk67mSJgfCCTn7xBfew",
+        "name": "AI Explained"
+      },
+      {
+        "id": "UCWX3yGbODI3HLBSlMzamNyg",
+        "name": "Two Minute Papers"
+      },
+      {
+        "id": "UCVls1GmFKf6WlTraIb_IaJg",
+        "name": "Sentdex"
+      }
+    ]
+  },
+  "arxiv": {
+    "queries": [
+      "agentic AI",
+      "LLM agent autonomous",
+      "multi-agent language model",
+      "tool use large language model",
+      "LLM planning reasoning agent"
+    ],
+    "categories": ["cs.AI", "cs.LG", "cs.CL"]
+  }
+}
